@@ -1,0 +1,2 @@
+git config --global user.name lariesther
+git config --global user.email larissafantinatti24@gmail.com
